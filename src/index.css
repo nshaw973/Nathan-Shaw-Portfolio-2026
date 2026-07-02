@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-roboto: 'Roboto', sans-serif;
+
+  --color-pale-amber-50: #fcfce8;
+  --color-pale-amber-100: #faf9d1;
+  --color-pale-amber-200: #f5f2a3;
+  --color-pale-amber-300: #f0ec75;
+  --color-pale-amber-400: #ebe547;
+  --color-pale-amber-500: #e6df19;
+  --color-pale-amber-600: #b8b214;
+  --color-pale-amber-700: #8a860f;
+  --color-pale-amber-800: #5c590a;
+  --color-pale-amber-900: #2e2d05;
+  --color-pale-amber-950: #201f04;
+
+  --color-sky-blue-(light)-50: #eaf6fb;
+  --color-sky-blue-(light)-100: #d5edf6;
+  --color-sky-blue-(light)-200: #abdbed;
+  --color-sky-blue-(light)-300: #81cae4;
+  --color-sky-blue-(light)-400: #57b8db;
+  --color-sky-blue-(light)-500: #2da6d2;
+  --color-sky-blue-(light)-600: #2485a8;
+  --color-sky-blue-(light)-700: #1b647e;
+  --color-sky-blue-(light)-800: #124254;
+  --color-sky-blue-(light)-900: #09212a;
+  --color-sky-blue-(light)-950: #06171d;
+
+  --color-sky-aqua-50: #e9f8fc;
+  --color-sky-aqua-100: #d3f2f8;
+  --color-sky-aqua-200: #a7e5f1;
+  --color-sky-aqua-300: #7bd8ea;
+  --color-sky-aqua-400: #4fcbe3;
+  --color-sky-aqua-500: #22bedd;
+  --color-sky-aqua-600: #1c98b0;
+  --color-sky-aqua-700: #157284;
+  --color-sky-aqua-800: #0e4c58;
+  --color-sky-aqua-900: #07262c;
+  --color-sky-aqua-950: #051b1f;
+
+  --color-blue-green-50: #ebf6f9;
+  --color-blue-green-100: #d8ecf3;
+  --color-blue-green-200: #b0dae8;
+  --color-blue-green-300: #89c7dc;
+  --color-blue-green-400: #62b5d0;
+  --color-blue-green-500: #3ba2c4;
+  --color-blue-green-600: #2f829d;
+  --color-blue-green-700: #236176;
+  --color-blue-green-800: #17414f;
+  --color-blue-green-900: #0c2027;
+  --color-blue-green-950: #08171b;
+
+  --color-baltic-blue-50: #e9f3fb;
+  --color-baltic-blue-100: #d4e7f7;
+  --color-baltic-blue-200: #a9ceef;
+  --color-baltic-blue-300: #7eb6e7;
+  --color-baltic-blue-400: #539edf;
+  --color-baltic-blue-500: #2885d7;
+  --color-baltic-blue-600: #206bac;
+  --color-baltic-blue-700: #185081;
+  --color-baltic-blue-800: #103556;
+  --color-baltic-blue-900: #081b2b;
+  --color-baltic-blue-950: #06131e;
+
+  --color-baltic-blue-50: #e9f2fb;
+  --color-baltic-blue-100: #d4e5f7;
+  --color-baltic-blue-200: #a9cbef;
+  --color-baltic-blue-300: #7eb1e7;
+  --color-baltic-blue-400: #5397df;
+  --color-baltic-blue-500: #287dd7;
+  --color-baltic-blue-600: #2064ac;
+  --color-baltic-blue-700: #184b81;
+  --color-baltic-blue-800: #103256;
+  --color-baltic-blue-900: #08192b;
+  --color-baltic-blue-950: #06111e;
+
+  --color-dusk-blue-50: #ecf0f9;
+  --color-dusk-blue-100: #d8e1f3;
+  --color-dusk-blue-200: #b2c2e6;
+  --color-dusk-blue-300: #8ba4da;
+  --color-dusk-blue-400: #6586cd;
+  --color-dusk-blue-500: #3e68c1;
+  --color-dusk-blue-600: #32539a;
+  --color-dusk-blue-700: #253e74;
+  --color-dusk-blue-800: #19294d;
+  --color-dusk-blue-900: #0c1527;
+  --color-dusk-blue-950: #090f1b;
+
+  --color-shadow-grey-50: #f0f0f5;
+  --color-shadow-grey-100: #e2e1ea;
+  --color-shadow-grey-200: #c5c2d6;
+  --color-shadow-grey-300: #a8a4c1;
+  --color-shadow-grey-400: #8b86ac;
+  --color-shadow-grey-500: #6e6798;
+  --color-shadow-grey-600: #585379;
+  --color-shadow-grey-700: #423e5b;
+  --color-shadow-grey-800: #2c293d;
+  --color-shadow-grey-900: #16151e;
+  --color-shadow-grey-950: #0f0e15;
+
+  --color-space-indigo-50: #efeef7;
+  --color-space-indigo-100: #dfddee;
+  --color-space-indigo-200: #bfbbdd;
+  --color-space-indigo-300: #9f98cd;
+  --color-space-indigo-400: #7e76bc;
+  --color-space-indigo-500: #5e54ab;
+  --color-space-indigo-600: #4b4389;
+  --color-space-indigo-700: #393267;
+  --color-space-indigo-800: #262244;
+  --color-space-indigo-900: #131122;
+  --color-space-indigo-950: #0d0c18;
+
+  --color-space-indigo-50: #ebf1f9;
+  --color-space-indigo-100: #d7e2f4;
+  --color-space-indigo-200: #afc5e9;
+  --color-space-indigo-300: #88a9dd;
+  --color-space-indigo-400: #608cd2;
+  --color-space-indigo-500: #386fc7;
+  --color-space-indigo-600: #2d599f;
+  --color-space-indigo-700: #224377;
+  --color-space-indigo-800: #162c50;
+  --color-space-indigo-900: #0b1628;
+  --color-space-indigo-950: #08101c;
+}
